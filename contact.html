@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="styles_2.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Глэмпинг «У заповедника»</h1>
+        </div>
+        <nav class="nav">
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О заповеднике</a></li>
+                <li><a href="services.html">Услуги</a></li>
+                <li><a href="gallery.html">Фото</a></li>
+                <li class="active"><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="section contact-section">
+            <h3>Свяжитесь с нами</h3>
+
+            <div class="contact-container">
+                <form class="contact-form" action="#" method="POST">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required>
+
+                    <label for="date">Дата заезда:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Отправить заявку</button>
+                </form>
+
+                <div class="contact-info">
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> info@glamping-kerzhenskiy.ru</p>
+                        <p><strong>Телефон:</strong> +7 (831) 234-56-78</p>
+                        <p><strong>Соцсети:</strong>
+                            <a href="https://vk.com/glamping_kerzhenskiy" target="_blank">VK</a> |
+                            <a href="https://t.me/glamping_kerzhenskiy" target="_blank">Telegram</a>
+                        </p>
+                        <p><strong>Адрес:</strong> г. Нижний Новгород, ул. Ярославская, 2</p>
+                    </div>
+
+                    <div class="map">
+                        <iframe
+                            src="https://yandex.ru/maps/47/nizhny-novgorod/house/yaroslavskaya_ulitsa_2/YEoYfw9iSEYBQFtsfX9wdnpmYw==/?l=masstransit&ll=43.982136%2C56.317658&no-distribution=1&z=16.71"
+                            width="100%" height="250" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Глэмпинг «У заповедника». Все права защищены.</p>
+    </footer>
+</body>
+</html>
